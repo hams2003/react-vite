@@ -1,10 +1,16 @@
 import './App.css'
+import TheFooter from './components/TheFooter/TheFooter'
+import TheHeader from './components/TheHeader/TheHeader'
 function App() {
   
   return (
       <div>
-      <h1>hello react</h1>
-      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Qui, nesciunt unde voluptates necessitatibus hic id culpa in saepe quam debitis obcaecati illum nostrum sed quidem, consectetur, error quo dolorum ipsam.</p>
+      <TheHeader/>
+      <section>
+        <h2>react</h2>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo perferendis illum libero minima ipsum odio itaque reiciendis. Aperiam alias, harum cupiditate rerum totam eius corrupti, nam labore cumque error quisquam?</p>
+      </section>
+      <TheFooter/>
      </div>
   )
 }
